@@ -1,0 +1,8 @@
+# 项目根 .gitignore — 各子目录有自己的忽略规则
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
